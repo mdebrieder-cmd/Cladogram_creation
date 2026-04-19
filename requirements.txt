@@ -1,3 +1,4 @@
 streamlit
 ete3
 six
+legacy-cgi
