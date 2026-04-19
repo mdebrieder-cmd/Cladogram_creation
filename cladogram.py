@@ -1,6 +1,12 @@
+try:
+    import cgi
+except ImportError:
+    import sys
+    import legacy_cgi
+    sys.modules['cgi'] = legacy_cgi
+
 import streamlit as st
 from ete3 import NCBITaxa, TreeStyle, NodeStyle
-import base64
 import os
 
 # Initialiseer NCBI database (cached om snelheid te behouden)
